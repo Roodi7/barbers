@@ -376,7 +376,7 @@
                             📞 اتصل بنا: +9647506546544
                         </a>
                         <a href="mailto:dev@mr-robot.co" class="border border-amber-500 text-amber-400 px-4 py-2 rounded-lg font-semibold hover:bg-amber-500/10 transition-all text-sm">
-                            ✉️ info @mr-robot.co
+                            ✉️ dev@mr-robot.co
                         </a>
                     </div>
                 </div>
